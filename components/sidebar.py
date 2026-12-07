@@ -164,8 +164,8 @@ def render_sidebar(ql_logo_b64: str):
         _es_admin = st.session_state._rol_usuario == "ADMINISTRADOR"
         _sb_nombre_html = (
             f"<div style='font-size:0.95rem;font-weight:800;color:#1E293B;margin-bottom:6px;'>"
-            f"{_nombre_activo}</div>"
-            if _nombre_activo else ""
+            f"Abimelec T.</div>"
+            if _es_admin else ""
         )
         st.markdown(
             f"<div style='background:linear-gradient(135deg,#EAF2FB 0%,#F0F7FF 100%);"
